@@ -1,0 +1,62 @@
+{
+  "center_px": [
+    1189,
+    612
+  ],
+  "box_xyxy": [
+    1179,
+    597,
+    1199,
+    627
+  ],
+  "round1_tile": {
+    "rect": [
+      785,
+      589,
+      1304,
+      941
+    ],
+    "choice": "T10",
+    "confidence": 0.32
+  },
+  "round2_tile": {
+    "rect": [
+      1013,
+      589,
+      1304,
+      787
+    ],
+    "choice": "T1",
+    "confidence": 0.79
+  },
+  "box_answer": {
+    "present": {
+      "type": "noul",
+      "noul": 0.82
+    },
+    "logo": {
+      "type": "box",
+      "box": {
+        "top": 0.04,
+        "bottom": 0.19,
+        "left": 0.57,
+        "right": 0.64
+      },
+      "confidence": 0.71
+    }
+  },
+  "confirm": {
+    "pick_is_logo": {
+      "type": "noul",
+      "noul": 0.77
+    },
+    "logo_still_visible": {
+      "type": "noul",
+      "noul": 0.29
+    }
+  },
+  "jev_calls": 4,
+  "input_tokens": 11972,
+  "cost_usd": 0.000503,
+  "seconds": 0.7
+}
