@@ -5,7 +5,7 @@ The puzzle is the image attached to that post (`HZicDELakAAsa1W.jpg`, 1671×941)
 
 [Jev](https://typesafe.ai/) is TypeSafe AI's model for typed decisions with calibrated confidence. It accepts images and bounding-box questions when a request sends the `TypeSafe-Danger-Zone-Images: true` header ([docs](https://docs.typesafe.ai/images#turning-on-images)). Both scripts send that header and use `jev-1.14.0`.
 
-![Puzzle with the logo Jev found circled](found_jev_search.png)
+![Puzzle with the logo Jev found circled](found_jev_search.svg)
 
 ## Approach: `jev_search.py` (Jev does the search)
 
@@ -31,6 +31,8 @@ This follows the "Search a large image" pattern in the [Jev image docs](https://
 | Cost | 4 Jev calls, 11,972 input tokens, about $0.0005, 0.7 s |
 
 Full output: [`jev_search_output.json`](jev_search_output.json).
+
+The marked image is [`found_jev_search.svg`](found_jev_search.svg), an SVG that wraps the marked PNG.
 
 ## Simple version: `find_logo.py`
 
